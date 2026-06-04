@@ -1,0 +1,26 @@
+{
+  "name": "sequenzy-email-marketing",
+  "slug": "sequenzy-email-marketing",
+  "version": "1.0.0",
+  "description": "Operate Sequenzy email marketing workflows for subscribers, segments, campaigns, sequences, templates, transactional email, and delivery stats with safe review-first defaults.",
+  "author": {
+    "name": "Sequenzy",
+    "github": "https://github.com/Sequenzy"
+  },
+  "license": "MIT",
+  "tags": [
+    "email-marketing",
+    "campaigns",
+    "subscribers",
+    "automation",
+    "sequenzy"
+  ],
+  "category": "Marketing & SEO",
+  "compatibleWith": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Copilot",
+    "Codex"
+  ]
+}

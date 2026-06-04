@@ -1,0 +1,6 @@
+{
+  "canonicalSkillRepo": "https://github.com/Sequenzy/skills",
+  "canonicalSkillPath": "skills/sequenzy-email-marketing",
+  "installCommand": "npx skills add Sequenzy/skills --skill sequenzy-email-marketing",
+  "productUrl": "https://sequenzy.com"
+}

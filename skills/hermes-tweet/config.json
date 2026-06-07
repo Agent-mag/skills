@@ -1,0 +1,18 @@
+{
+  "plugin": {
+    "package": "Xquik-dev/hermes-tweet",
+    "installCommand": "hermes plugins install Xquik-dev/hermes-tweet --enable"
+  },
+  "environment": {
+    "required": [
+      "XQUIK_API_KEY"
+    ],
+    "optional": [
+      "HERMES_TWEET_ENABLE_ACTIONS"
+    ]
+  },
+  "safety": {
+    "actionsEnabledByDefault": false,
+    "secretHandling": "Use local environment variables or an approved secret store. Never paste keys into prompts, issues, logs, or public files."
+  }
+}

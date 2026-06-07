@@ -1,6 +1,6 @@
 {
-  "total": 492,
-  "updatedAt": "2026-04-23T21:53:42.779Z",
+  "total": 493,
+  "updatedAt": "2026-06-07T20:35:00Z",
   "registry": "Agent Mag Skills Registry",
   "url": "https://theagentmag.com/skills",
   "skills": [
@@ -3356,6 +3356,19 @@
         "Cursor",
         "Windsurf",
         "Copilot"
+      ]
+    },
+    {
+      "slug": "hermes-tweet",
+      "name": "hermes-tweet",
+      "description": "Guide agents through safe Hermes Tweet setup for X/Twitter search, tweet lookup, threads, trends, and gated actions in Hermes Agent.",
+      "author": "Xquik",
+      "category": "Browsing & Search",
+      "compatibleWith": [
+        "Hermes Agent",
+        "Claude Code",
+        "Codex",
+        "Cursor"
       ]
     },
     {

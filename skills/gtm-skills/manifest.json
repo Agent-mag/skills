@@ -1,0 +1,20 @@
+{
+  "name": "gtm-skills",
+  "slug": "gtm-skills",
+  "version": "1.0.0",
+  "description": "189+ open-source go-to-market playbooks for AI agents. Covers marketing, sales, customer success, and revenue operations across 26 categories. When the user wants to execute GTM tasks — prospecting, enrichment, outbound, content marketing, SEO, ABM, analytics, automation, creative, demand gen, customer success, founder-led GTM, pricing, positioning, or any revenue-generating workflow — load this skill. Also use when the user mentions 'GTM', 'go-to-market', 'sales playbook', 'marketing strategy', 'outbound', 'pipeline', 'revenue operations', 'RevOps', 'ICP', 'lead generation', 'enrichment', 'cold outreach', 'ABM', or 'growth.' Compatible with Claude Code, Codex, Cursor, GitHub Copilot, and 12+ agent platforms.",
+  "author": {
+    "name": "LeadMagic",
+    "github": "https://github.com/LeadMagic"
+  },
+  "license": "MIT",
+  "tags": ["gtm", "go-to-market", "marketing", "sales", "revenue", "saas", "b2b", "agent-skills"],
+  "category": "Marketing & SEO",
+  "compatibleWith": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Copilot",
+    "Codex"
+  ]
+}

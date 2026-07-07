@@ -1,0 +1,27 @@
+{
+  "name": "routerbase-model-gateway",
+  "slug": "routerbase-model-gateway",
+  "version": "1.0.0",
+  "description": "Integrate and route AI model requests through RouterBase. Use when migrating OpenAI-compatible clients, choosing model IDs, designing fallbacks, or building chat, image, video, audio, and embedding workflows through RouterBase.",
+  "author": {
+    "name": "zenlee123",
+    "github": "https://github.com/zenlee123"
+  },
+  "license": "MIT",
+  "tags": [
+    "routerbase",
+    "openai-compatible",
+    "model-routing",
+    "llm",
+    "api"
+  ],
+  "category": "Code & Compute",
+  "compatibleWith": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Windsurf",
+    "Copilot",
+    "OpenCode"
+  ]
+}

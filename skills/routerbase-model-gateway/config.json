@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://routerbase.com/v1",
+  "credentialEnvVar": "ROUTERBASE_API_KEY",
+  "defaultModality": "chat",
+  "requiresLiveCatalogCheck": true,
+  "logSecrets": false
+}

@@ -135,4 +135,5 @@ If any secret appears in chat or logs:
 - Hermes Tweet: https://github.com/Xquik-dev/hermes-tweet
 - Hermes Agent Plugins: https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins/
 - Build a Hermes Plugin: https://hermes-agent.nousresearch.com/docs/guides/build-a-hermes-plugin/
+- Xquik x-twitter-scraper: https://github.com/Xquik-dev/x-twitter-scraper
 - Xquik: https://xquik.com

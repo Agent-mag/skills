@@ -6,6 +6,9 @@
 
 **Guide agents through safe Hermes Tweet setup for X/Twitter search, tweet lookup, threads, trends, and gated actions in Hermes Agent.**
 
+Xquik is an independent third-party service. Not affiliated with X Corp.
+"Twitter" and "X" are trademarks of X Corp.
+
 [![Browse Skills](https://img.shields.io/badge/Browse_Skills-theagentmag.com/skills-000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://theagentmag.com/skills)
 [![Category](https://img.shields.io/badge/Category-Browsing_%26_Search-000?style=for-the-badge)](https://theagentmag.com/skills)
 [![Agent Mag](https://img.shields.io/badge/by-Agent_Mag-000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyTDIgMjJoMjBMMTIgMnoiLz48L3N2Zz4=)](https://theagentmag.com)
@@ -27,7 +30,7 @@ Use this skill when the user wants Hermes Agent to search X/Twitter, read tweets
 ## Install
 
 ```bash
-npx agentmag add skill hermes-tweet
+npx agentmag add hermes-tweet
 ```
 
 ## What's Included
@@ -57,6 +60,7 @@ npx agentmag add skill hermes-tweet
 ## Setup Notes
 
 - Requires Hermes Agent and the Hermes Tweet plugin.
+- Uses the public Hermes Tweet v0.1.8 plugin release.
 - Requires `XQUIK_API_KEY` for authenticated read workflows.
 - Uses `HERMES_TWEET_ENABLE_ACTIONS=true` only for approved action workflows.
 - Stores no credentials in this skill bundle.
@@ -71,6 +75,11 @@ npx agentmag add skill hermes-tweet
 - **Category:** Browsing & Search
 - **License:** MIT
 - **Slug:** `hermes-tweet`
+
+## Sources
+
+- [Xquik x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper)
+- [Hermes Tweet plugin](https://github.com/Xquik-dev/hermes-tweet)
 
 ---
 

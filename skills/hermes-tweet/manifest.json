@@ -1,0 +1,26 @@
+{
+  "name": "hermes-tweet",
+  "slug": "hermes-tweet",
+  "version": "1.0.0",
+  "description": "Guide agents through safe Hermes Tweet setup for X/Twitter search, tweet lookup, threads, trends, and gated actions in Hermes Agent.",
+  "author": {
+    "name": "Xquik",
+    "github": "https://github.com/Xquik-dev"
+  },
+  "license": "MIT",
+  "tags": [
+    "hermes-agent",
+    "xquik",
+    "twitter",
+    "x",
+    "social-listening",
+    "automation"
+  ],
+  "category": "Browsing & Search",
+  "compatibleWith": [
+    "Hermes Agent",
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "validate_production_manifest",
+    "description": "Checks required project metadata, production stage, and declared rights status. It does not read files, call networks, or publish data.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "manifest": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "The production metadata manifest supplied for read-only validation."
+        }
+      },
+      "required": ["manifest"]
+    }
+  }
+]

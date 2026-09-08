@@ -1,0 +1,14 @@
+{
+  "name": "shar-production-metadata-validation",
+  "slug": "shar-production-metadata-validation",
+  "version": "1.0.0",
+  "description": "Validate rights-aware production metadata manifests with the read-only SHAR Production Metadata MCP before recommending release or handoff.",
+  "author": {
+    "name": "SHAR Production",
+    "github": "https://github.com/SHARProduction"
+  },
+  "license": "MIT",
+  "tags": ["mcp", "metadata-validation", "rights-aware", "video-production"],
+  "category": "Data & Files",
+  "compatibleWith": ["Codex", "Claude Code", "Cursor", "Copilot"]
+}

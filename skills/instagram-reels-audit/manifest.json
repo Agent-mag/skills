@@ -1,0 +1,17 @@
+{
+  "name": "instagram-reels-audit",
+  "slug": "instagram-reels-audit",
+  "version": "1.0.0",
+  "description": "Audit a bounded sample of Instagram Reels using SocialMediaScraper to compare formats, topics and visible engagement with source links.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "youtube-sponsor-research",
+  "slug": "youtube-sponsor-research",
+  "version": "1.0.0",
+  "description": "Research sponsorship evidence returned by SocialMediaScraper YouTube video sponsor and metadata operations for a sourced partnership-research list.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

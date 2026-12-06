@@ -1,0 +1,17 @@
+{
+  "name": "social-content-change-report",
+  "slug": "social-content-change-report",
+  "version": "1.0.0",
+  "description": "Compare an authorized saved baseline with a new bounded SocialMediaScraper public-content sample to report observed additions and metric changes.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

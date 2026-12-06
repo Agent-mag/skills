@@ -1,0 +1,17 @@
+{
+  "name": "socialmediascraper-api",
+  "slug": "socialmediascraper-api",
+  "version": "1.0.0",
+  "description": "Retrieve public social media profiles, posts, comments and video transcripts through SocialMediaScraper MCP or the REST API for creator discovery, competitor research, social listening and RAG.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

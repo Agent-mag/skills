@@ -1,0 +1,17 @@
+{
+  "name": "facebook-ad-creative-research",
+  "slug": "facebook-ad-creative-research",
+  "version": "1.0.0",
+  "description": "Research supported public Facebook Ad Library records with SocialMediaScraper to compare ad messages, creative themes and available transcripts.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

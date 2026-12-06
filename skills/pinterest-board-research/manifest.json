@@ -1,0 +1,17 @@
+{
+  "name": "pinterest-board-research",
+  "slug": "pinterest-board-research",
+  "version": "1.0.0",
+  "description": "Use SocialMediaScraper public Pinterest search, board and pin metadata to research content themes and organize a source-linked inspiration brief.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "tiktok-shop-product-research",
+  "slug": "tiktok-shop-product-research",
+  "version": "1.0.0",
+  "description": "Compare supported TikTok Shop product listings and public review samples through SocialMediaScraper for product and merchandising research.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

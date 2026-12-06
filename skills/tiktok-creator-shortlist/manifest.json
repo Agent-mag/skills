@@ -1,0 +1,17 @@
+{
+  "name": "tiktok-creator-shortlist",
+  "slug": "tiktok-creator-shortlist",
+  "version": "1.0.0",
+  "description": "Find relevant TikTok creators with SocialMediaScraper public search, profiles and video evidence; produce a sourced shortlist for human review.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

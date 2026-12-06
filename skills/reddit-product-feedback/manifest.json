@@ -1,0 +1,17 @@
+{
+  "name": "reddit-product-feedback",
+  "slug": "reddit-product-feedback",
+  "version": "1.0.0",
+  "description": "Analyze relevant public Reddit discussions with SocialMediaScraper to identify product questions, objections and feature requests with cited examples.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

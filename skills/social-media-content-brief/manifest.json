@@ -1,0 +1,17 @@
+{
+  "name": "social-media-content-brief",
+  "slug": "social-media-content-brief",
+  "version": "1.0.0",
+  "description": "Turn a bounded sample of public social posts and audience questions into original content briefs with SocialMediaScraper, linking each proposed angle to evidence and distinguishing content gaps from unmeasured market demand.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

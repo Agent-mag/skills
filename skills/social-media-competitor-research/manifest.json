@@ -1,0 +1,17 @@
+{
+  "name": "social-media-competitor-research",
+  "slug": "social-media-competitor-research",
+  "version": "1.0.0",
+  "description": "Research competitors’ public social profiles, posts and videos with SocialMediaScraper and create a source-backed content strategy comparison.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

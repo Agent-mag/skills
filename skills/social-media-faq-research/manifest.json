@@ -1,0 +1,17 @@
+{
+  "name": "social-media-faq-research",
+  "slug": "social-media-faq-research",
+  "version": "1.0.0",
+  "description": "Research recurring customer questions in supported public social comments with SocialMediaScraper and draft a cited FAQ backlog, separating audience evidence from answers that require verified first-party product or policy sources.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "linkedin-company-research",
+  "slug": "linkedin-company-research",
+  "version": "1.0.0",
+  "description": "Research public LinkedIn company information, posts and advertised jobs with SocialMediaScraper to prepare a sourced business-research brief.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

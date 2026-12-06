@@ -1,0 +1,17 @@
+{
+  "name": "youtube-video-evidence-brief",
+  "slug": "youtube-video-evidence-brief",
+  "version": "1.0.0",
+  "description": "Use SocialMediaScraper YouTube search, metadata and available transcripts to create a source-backed research brief for a specific question.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

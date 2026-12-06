@@ -1,0 +1,17 @@
+{
+  "name": "social-media-transcript-research",
+  "slug": "social-media-transcript-research",
+  "version": "1.0.0",
+  "description": "Retrieve available public video transcripts with SocialMediaScraper for source-backed summaries, video research and retrieval-augmented generation.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

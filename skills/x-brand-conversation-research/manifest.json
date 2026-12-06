@@ -1,0 +1,17 @@
+{
+  "name": "x-brand-conversation-research",
+  "slug": "x-brand-conversation-research",
+  "version": "1.0.0",
+  "description": "Use SocialMediaScraper X/Twitter public search and post/profile data to create an evidence-backed topic or brand conversation brief.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

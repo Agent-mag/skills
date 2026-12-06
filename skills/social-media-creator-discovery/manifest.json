@@ -1,0 +1,17 @@
+{
+  "name": "social-media-creator-discovery",
+  "slug": "social-media-creator-discovery",
+  "version": "1.0.0",
+  "description": "Find and compare relevant creators using SocialMediaScraper public profile/search/post APIs, with sourced shortlists and clear selection criteria.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

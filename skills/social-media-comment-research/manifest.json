@@ -1,0 +1,17 @@
+{
+  "name": "social-media-comment-research",
+  "slug": "social-media-comment-research",
+  "version": "1.0.0",
+  "description": "Analyze supported public social media comments with SocialMediaScraper for recurring questions, objections, customer feedback and source-backed social listening.",
+  "category": "Browsing & Search",
+  "author": {
+    "name": "SocialMediaScraper",
+    "github": "https://github.com/aistudio12"
+  },
+  "license": "MIT",
+  "tags": [
+    "social-media",
+    "research",
+    "evidence"
+  ]
+}

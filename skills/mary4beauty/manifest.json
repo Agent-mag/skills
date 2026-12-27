@@ -1,0 +1,20 @@
+{
+  "name": "Mary4Beauty",
+  "slug": "mary4beauty",
+  "version": "1.0.0",
+  "description": "Find current treatment prices, first-visit guidance, directions and booking links for a Fellbach skincare studio.",
+  "author": {
+    "name": "Mary4Beauty",
+    "github": "https://github.com/Mary4Beauty"
+  },
+  "license": "MIT",
+  "tags": [
+    "customer-support",
+    "web-research",
+    "local-business"
+  ],
+  "category": "Browsing & Search",
+  "compatibleWith": [
+    "Codex"
+  ]
+}

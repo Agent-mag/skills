@@ -1,0 +1,20 @@
+{
+  "name": "amazon-media",
+  "slug": "amazon-media",
+  "version": "1.0.0",
+  "description": "Retrieve available Amazon listing images and videos through the AMZ Downloader MCP service.",
+  "author": {
+    "name": "ecom-crawl contributors",
+    "github": "https://github.com/ecom-crawl"
+  },
+  "license": "MIT",
+  "tags": [
+    "amazon",
+    "product media",
+    "mcp"
+  ],
+  "category": "Data & Analytics",
+  "compatibleWith": [
+    "Codex"
+  ]
+}
